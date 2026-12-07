@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.2.5",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.5/NexaAI-0.2.5.apk",
-  "sha256": "b3e64d2e5b6f2341118135eff9d3d2daa075a97cc8d5e8c06668979f20522b46",
-  "sizeBytes": 12278998,
-  "notes": "- Gõ @ để gọi một AI theo bí danh hoặc dùng @all để gửi cả nhóm. Danh sách hiện tối đa ba hàng và cuộn khi có thêm hồ sơ.\n- Xóa hồ sơ khỏi Nexa AI ngay trong tab Tài khoản. Lịch sử trò chuyện được giữ lại."
+  "versionCode": 9,
+  "versionName": "0.2.6",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.6/NexaAI-0.2.6.apk",
+  "sha256": "5e94fbdc882e3fa28c5279852d30dfafb20f8697a1415f04358fae2dcf2e8038",
+  "sizeBytes": 12279002,
+  "notes": "- Gộp Ảnh, Tệp và Cá nhân vào nút +. Chọn Nhanh, Cả nhóm hoặc Hội đồng từ một nút trên cùng hàng với mic và nút gửi.\n- Bỏ dải Gợi ý để dành chỗ cho trò chuyện. Thanh tab gọn hơn, ẩn khi mở bàn phím và hiện lại khi đóng bàn phím.\n- Bàn phím tự ẩn sau khi gửi tin nhắn."
 }
