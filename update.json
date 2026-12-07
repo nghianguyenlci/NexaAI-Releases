@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.1.1/NexaAI-0.1.1.apk",
-  "sha256": "5b23474dbd1cfcfa603672895441f75e3fb152f7581e5d2293c712d7ef6d54f6",
-  "sizeBytes": 11685327,
-  "notes": "- Bỏ dòng mô tả cập nhật được khoanh trong màn hình Đội AI; giữ nút Kiểm tra cập nhật.\n- Thêm nhiều hồ sơ API trong mỗi nhóm GPT và Gemini: tên riêng, key riêng, model riêng; thêm/sửa/xóa.\n- Tích nhiều hồ sơ cùng tham gia Cả nhóm/Hội đồng, kể cả nhiều hồ sơ cùng một nhà cung cấp.\n- Chọn hồ sơ mặc định cho chế độ Nhanh. Chỉ dùng thành viên đã chọn để điều phối và tổng hợp.\n- Hiển thị số thành viên và số lượt API tối đa trước khi gửi; hồ sơ mới chưa tự tham gia.\n- Có nút mở trang lấy API key chính thức ngay trong phần cấu hình.\n- Chuyển cấu hình cũ sang nhiều hồ sơ, giữ key/model và lịch sử khi cập nhật.\n- Giữ nguyên khóa ký và cơ chế cập nhật trong app, tự dọn APK sau khi cài thành công."
+  "versionCode": 3,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.0/NexaAI-0.2.0.apk",
+  "sha256": "8667be46cb0a51194c61fd4f7a870ace845bc41fa0a9f6ec63f2ad13a7006961",
+  "sizeBytes": 11947529,
+  "notes": "- Chuyển sang Continue with ChatGPT để dùng hạn mức gói khi tài khoản được cấp quyền; bỏ API key và mọi đường gọi API trả phí.\n- Hỗ trợ nhiều hồ sơ ChatGPT cùng tham gia Cả nhóm/Hội đồng; chọn model theo quyền của từng tài khoản.\n- Tạm ẩn Gemini và Copilot; không quảng cáo kết nối thuê bao chưa được hỗ trợ.\n- Mã hóa phiên đăng nhập, xác minh danh tính, tự làm mới phiên và ngắt kết nối.\n- Sửa kiểm tra cập nhật: chống cache, đối chiếu GitHub Releases và manifest đi kèm APK; lỗi xác minh không báo nhầm đã mới nhất.\n- Giữ kiểm tra chữ ký/SHA-256, thông báo khi mở app và dọn tệp sau khi Android xác nhận nâng cấp thành công.\n\nLưu ý: đăng nhập thực tế cần ChatGPT cấp quyền dùng gói cho Nexa AI. Để chỉ dùng phần có trong gói, tắt sử dụng credit bổ sung trong Cài đặt sử dụng ChatGPT. Hết hạn mức sẽ dừng, không tự chuyển sang API key."
 }
