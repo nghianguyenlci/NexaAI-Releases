@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.2",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.2/NexaAI-0.2.2.apk",
-  "sha256": "7f24df314b6ac6ae33e232bb60d1c533cb08aebb270f6357e82a9f22cfa5e974",
-  "sizeBytes": 12229790,
-  "notes": "- Trò chuyện ngay trong tab Lệnh với logo và bí danh theo từng tài khoản.\n- Nhấn giữ để chọn nhiều tác vụ. Chuyển vào Lưu trữ, xóa thủ công hoặc để tác vụ tạm tự dọn sau 60 ngày.\n- Tài khoản có cấu hình riêng cho Trò chuyện và Công việc, cùng lối xem hạn mức trong ChatGPT.\n- Cài đặt có sao lưu, khôi phục từ tệp và mục Có gì mới theo phiên bản."
+  "versionCode": 6,
+  "versionName": "0.2.3",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.3/NexaAI-0.2.3.apk",
+  "sha256": "0565d940e8d1bcda513e237cf28edcc77ae6195156a3c8e7ec05d22e3f010ecd",
+  "sizeBytes": 12246174,
+  "notes": "- Nhập tệp JSON của Codex Monitor để xem phần trăm còn lại và giờ đặt lại của từng tài khoản. Nexa ghi thời điểm lấy số liệu và đánh dấu dữ liệu cũ.\n- Sửa lỗi không chuyển trực tiếp từ Lưu trữ sang Cài đặt và các tab khác."
 }
