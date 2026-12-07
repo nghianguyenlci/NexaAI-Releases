@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.1.0/NexaAI-0.1.0.apk",
-  "sha256": "90d14ec49353d485e522b183c93c3f4b718bb9f9a079b69dee00dbfc598006f8",
-  "sizeBytes": 11668947,
-  "notes": "- Android native, giao diện tím–xanh theo demo đã duyệt, không có hàng tiêu đề ở màn hình chính.\n- Logo ngôi sao bốn cánh thống nhất trong ứng dụng và biểu tượng Android.\n- GPT và Gemini qua API; Nhanh, Cả nhóm, Hội đồng; hủy yêu cầu bằng nút Dừng.\n- Dự án, lịch sử tác vụ, token, nhập ảnh/PDF/văn bản, lưu kết quả vào Kho.\n- Khóa API mã hóa bằng Android Keystore.\n- Tự kiểm tra cập nhật khi mở; thông báo bản mới; tải/cài ngay trong app.\n- Kiểm tra SHA-256, package, versionCode và chữ ký trước khi cài.\n- Tự xóa APK tạm sau khi cập nhật thành công, dự phòng dọn ở lần mở tiếp theo."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.1.1/NexaAI-0.1.1.apk",
+  "sha256": "5b23474dbd1cfcfa603672895441f75e3fb152f7581e5d2293c712d7ef6d54f6",
+  "sizeBytes": 11685327,
+  "notes": "- Bỏ dòng mô tả cập nhật được khoanh trong màn hình Đội AI; giữ nút Kiểm tra cập nhật.\n- Thêm nhiều hồ sơ API trong mỗi nhóm GPT và Gemini: tên riêng, key riêng, model riêng; thêm/sửa/xóa.\n- Tích nhiều hồ sơ cùng tham gia Cả nhóm/Hội đồng, kể cả nhiều hồ sơ cùng một nhà cung cấp.\n- Chọn hồ sơ mặc định cho chế độ Nhanh. Chỉ dùng thành viên đã chọn để điều phối và tổng hợp.\n- Hiển thị số thành viên và số lượt API tối đa trước khi gửi; hồ sơ mới chưa tự tham gia.\n- Có nút mở trang lấy API key chính thức ngay trong phần cấu hình.\n- Chuyển cấu hình cũ sang nhiều hồ sơ, giữ key/model và lịch sử khi cập nhật.\n- Giữ nguyên khóa ký và cơ chế cập nhật trong app, tự dọn APK sau khi cài thành công."
 }
