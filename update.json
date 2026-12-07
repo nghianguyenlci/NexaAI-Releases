@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.8",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.8/NexaAI-0.2.8.apk",
-  "sha256": "01eb9e5de959cb461c98ce5909511851e39f64eb9d6c62a1582a80c4d304f6c0",
-  "sizeBytes": 12344538,
-  "notes": "- Thêm kết nối nhiều tài khoản GitHub và chọn repo dùng chung cho đội AI.\n- Cấp quyền GitHub theo từng AI: Tắt, Chỉ đọc, Góp ý hoặc Sửa qua PR.\n- Đọc tệp, issue và PR trong trò chuyện. Góp ý và PR nháp cần được xác nhận trước khi gửi.\n- Bao gồm bản sửa ô nhập sau khi gửi và cấu hình Tốc độ theo từng hồ sơ."
+  "versionCode": 12,
+  "versionName": "0.2.9",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.9/NexaAI-0.2.9.apk",
+  "sha256": "315da40335cb4389889b09ab60558dde182bda5afd669081a80c24a3832f6fe0",
+  "sizeBytes": 12360918,
+  "notes": "- Sau khi xác nhận mã thiết bị trên GitHub, quay lại Nexa và chọn Đã xác nhận để lấy tài khoản.\n- Giữ phiên GitHub đã nhận để có thể hoàn tất khi mạng gián đoạn. Báo rõ bước kết nối gặp lỗi và tên máy chủ."
 }
