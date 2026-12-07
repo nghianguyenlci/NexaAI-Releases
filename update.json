@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.2.4",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.4/NexaAI-0.2.4.apk",
-  "sha256": "dea8b1556e4db23700349eb1294a1b752abb595f116890a48bbfe6da8e7e0459",
-  "sizeBytes": 12262614,
-  "notes": "- Liên kết một lần với từng tài khoản Codex Monitor trên cùng thiết bị. Nexa tự đọc hạn mức đã đồng bộ trong Monitor khi mở màn hạn mức.\n- Nội dung đổi trực tiếp theo tab được chọn, gồm Tác vụ, Tài khoản, Lưu trữ và Cài đặt."
+  "versionCode": 8,
+  "versionName": "0.2.5",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.5/NexaAI-0.2.5.apk",
+  "sha256": "b3e64d2e5b6f2341118135eff9d3d2daa075a97cc8d5e8c06668979f20522b46",
+  "sizeBytes": 12278998,
+  "notes": "- Gõ @ để gọi một AI theo bí danh hoặc dùng @all để gửi cả nhóm. Danh sách hiện tối đa ba hàng và cuộn khi có thêm hồ sơ.\n- Xóa hồ sơ khỏi Nexa AI ngay trong tab Tài khoản. Lịch sử trò chuyện được giữ lại."
 }
