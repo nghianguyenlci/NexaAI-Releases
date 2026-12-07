@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.2.3",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.3/NexaAI-0.2.3.apk",
-  "sha256": "0565d940e8d1bcda513e237cf28edcc77ae6195156a3c8e7ec05d22e3f010ecd",
-  "sizeBytes": 12246174,
-  "notes": "- Nhập tệp JSON của Codex Monitor để xem phần trăm còn lại và giờ đặt lại của từng tài khoản. Nexa ghi thời điểm lấy số liệu và đánh dấu dữ liệu cũ.\n- Sửa lỗi không chuyển trực tiếp từ Lưu trữ sang Cài đặt và các tab khác."
+  "versionCode": 7,
+  "versionName": "0.2.4",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.4/NexaAI-0.2.4.apk",
+  "sha256": "dea8b1556e4db23700349eb1294a1b752abb595f116890a48bbfe6da8e7e0459",
+  "sizeBytes": 12262614,
+  "notes": "- Liên kết một lần với từng tài khoản Codex Monitor trên cùng thiết bị. Nexa tự đọc hạn mức đã đồng bộ trong Monitor khi mở màn hạn mức.\n- Nội dung đổi trực tiếp theo tab được chọn, gồm Tác vụ, Tài khoản, Lưu trữ và Cài đặt."
 }
