@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.2.9",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.2.9/NexaAI-0.2.9.apk",
-  "sha256": "315da40335cb4389889b09ab60558dde182bda5afd669081a80c24a3832f6fe0",
-  "sizeBytes": 12360918,
-  "notes": "- Sau khi xác nhận mã thiết bị trên GitHub, quay lại Nexa và chọn Đã xác nhận để lấy tài khoản.\n- Giữ phiên GitHub đã nhận để có thể hoàn tất khi mạng gián đoạn. Báo rõ bước kết nối gặp lỗi và tên máy chủ."
+  "versionCode": 13,
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.3.0/NexaAI-0.3.0.apk",
+  "sha256": "a7f4c7217f1589fd20e38f55dcb21afae5316f6646395b758b58a1602a2c3ebb",
+  "sizeBytes": 12363005,
+  "notes": "Thêm Google Antigravity trong chế độ Nhanh qua Termux. Lưu bridge và nhập mã ghép đôi trong Tài khoản. Hỗ trợ trả lời từng phần, lịch sử hội thoại và dừng tác vụ."
 }
