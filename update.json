@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.3.0/NexaAI-0.3.0.apk",
-  "sha256": "a7f4c7217f1589fd20e38f55dcb21afae5316f6646395b758b58a1602a2c3ebb",
-  "sizeBytes": 12363005,
-  "notes": "Thêm Google Antigravity trong chế độ Nhanh qua Termux. Lưu bridge và nhập mã ghép đôi trong Tài khoản. Hỗ trợ trả lời từng phần, lịch sử hội thoại và dừng tác vụ."
+  "versionCode": 15,
+  "versionName": "0.3.5",
+  "apkUrl": "https://github.com/nghianguyenlci/NexaAI-Releases/releases/download/v0.3.5/NexaAI-0.3.5.apk",
+  "sha256": "739519ce7096189cea6b62e01c7f4155f5846a52f722205a3ef2d6df974467f1",
+  "sizeBytes": 12379385,
+  "notes": "- Điều phối tài khoản ChatGPT ngay trên điện thoại.\n- Chế độ Nhanh tự chọn hồ sơ tham gia khác cho tin nhắn mới khi xác nhận hết hạn mức 5 giờ hoặc tuần.\n- Tự ưu tiên lại hồ sơ mặc định sau khi các hạn mức đặt lại.\n- Lưu thời điểm đặt lại và đọc dữ liệu Codex Monitor đã liên kết.\n- Giữ nguyên hồ sơ khi gọi đích danh, đính kèm tệp hoặc dùng GitHub.\n- Không gửi lại yêu cầu bị từ chối do lỗi 429.\n- Giữ kết quả đã nhận khi một thành viên trong nhóm gặp lỗi."
 }
