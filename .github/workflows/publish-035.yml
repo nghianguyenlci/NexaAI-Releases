@@ -20,7 +20,7 @@ jobs:
           test "$(stat -c %s NexaAI-0.3.5.apk)" = 12379385
           tool=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
           "$tool" verify --print-certs NexaAI-0.3.5.apk | tee signer.txt
-          grep -F 'Signer #1 certificate SHA-256 digest: ca443f2caf62888998ac4d3bc2b5eeb8ecb2261d503fbf0bef12285f5e5ba554' signer.txt
+          test "$(awk '/certificate SHA-256 digest:/ {print $NF}' signer.txt | sort -u)" = 'ca443f2caf62888998ac4d3bc2b5eeb8ecb2261d503fbf0bef12285f5e5ba554'
       - name: Publish signed assets
         env:
           GH_TOKEN: ${{ github.token }}
