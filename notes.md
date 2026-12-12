@@ -1,0 +1,7 @@
+- Điều phối tài khoản ChatGPT ngay trên điện thoại.
+- Chế độ Nhanh tự chọn hồ sơ tham gia khác cho tin nhắn mới khi xác nhận hết hạn mức 5 giờ hoặc tuần.
+- Tự ưu tiên lại hồ sơ mặc định sau khi các hạn mức đặt lại.
+- Lưu thời điểm đặt lại và đọc dữ liệu Codex Monitor đã liên kết.
+- Giữ nguyên hồ sơ khi gọi đích danh, đính kèm tệp hoặc dùng GitHub.
+- Không gửi lại yêu cầu bị từ chối do lỗi 429.
+- Giữ kết quả đã nhận khi một thành viên trong nhóm gặp lỗi.
